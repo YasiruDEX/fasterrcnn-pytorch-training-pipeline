@@ -1,0 +1,52 @@
+data/*
+!data/README.md
+outputs/
+inference_outputs
+test.sh
+*__pycache__/
+
+# Custom weights folder (mainly for testing).
+weights/*
+!weights/readme.txt
+
+# Weights and Biases
+wandb/*
+
+# IPython checkpoints
+.ipynb_checkpoints
+
+# Dataset directory
+../dataset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model outputs
+*.pth
+*.pt
+*.onnx
+
+# Logs
+*.log
